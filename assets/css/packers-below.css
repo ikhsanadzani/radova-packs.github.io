@@ -63,10 +63,10 @@ section[data-label]::before{content:"// " attr(data-label) "  (" counter(section
 
 /* CTA Banner */
 .cta-section{padding-block:clamp(2.5rem,4.5vw,3.75rem)}
-.cta-banner{background:#0F2347;border-top:3px solid var(--red-600);border-radius:8px;padding:clamp(1.75rem,3vw,2.5rem);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.5rem;color:var(--white)}
+.cta-banner{background:#F2F6FC;border:1px solid var(--border-card);border-top:3px solid var(--red-600);border-radius:8px;padding:clamp(1.75rem,3vw,2.5rem);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.5rem;color:var(--text-primary)}
 :root[data-theme="dark"] .cta-banner{background:#151224;border:1px solid var(--border-card);border-top:3px solid var(--red-600)}
-.cta-banner h2{font-size:clamp(1.4rem,2.6vw,2rem);font-weight:900;color:var(--white);margin-bottom:0.35rem;letter-spacing:-0.02em}
-.cta-banner p{font-size:0.975rem;color:#C4C0D4;max-width:56ch;margin:0}
+.cta-banner h2{font-size:clamp(1.4rem,2.6vw,2rem);font-weight:900;color:var(--text-heading);margin-bottom:0.35rem;letter-spacing:-0.02em}
+.cta-banner p{font-size:0.975rem;color:var(--text-muted);max-width:56ch;margin:0}
 
 /* Buttons (.btn, .btn-primary, .btn-arrow, .btn-outline are inlined above the fold) */
 .btn-sm{height:36px;padding:0 1.1rem;font-size:13px}
