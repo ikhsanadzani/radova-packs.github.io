@@ -1,3 +1,4 @@
+acl
 gtk4
 gtk3
 networkmanager
