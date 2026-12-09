@@ -1,1 +1,10 @@
-
+acl
+fastfetch
+gtk3
+gtk4
+kitty
+networkmanager
+niri
+noctalia
+noctalia-greeter
+plymouth
