@@ -152,7 +152,7 @@ main {
    -------------------------------------------------------------------------- */
 .site-header{position:sticky;top:0;z-index:100;min-height:58px;padding:10px max(var(--pad-x),calc((100% - var(--container-max)) / 2));display:flex;align-items:center;justify-content:space-between;gap:1.25rem;background:var(--surface-header);backdrop-filter:blur(16px) saturate(180%);-webkit-backdrop-filter:blur(16px) saturate(180%);border-bottom:1px solid var(--border-line)}
 .brand{display:inline-flex;align-items:center;gap:0.625rem;flex-shrink:0}
-.brand-mark{width:28px;height:28px;border-radius:7px;background:var(--red-600);color:#FFFFFF;font-family:var(--font-heading);font-size:15px;font-weight:900;display:inline-flex;align-items:center;justify-content:center}
+.brand-mark{width:32px;height:32px;border-radius:7px;background:transparent;object-fit:contain;flex-shrink:0}
 .brand-name{font-family:var(--font-heading);font-size:13px;font-weight:900;letter-spacing:0.02em;text-transform:uppercase;color:var(--navy-900)}
 :root[data-theme="dark"] .brand-name{color:var(--white)}
 .header-menu{display:flex;align-items:center;gap:1.75rem}

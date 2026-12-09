@@ -34,6 +34,8 @@ const i18n = {
 en: {
 chip: "Packers Manual · v1.0.0.0",
 download: "Download",
+downloadLatest: "Download v1.0.0.0",
+selectVersion: "Select another version",
 github: "GitHub Repository",
 developer: "Developer",
 version: "Latest Version",
@@ -53,6 +55,8 @@ forumIntro: "The packers discussion runs on GitHub Issues through utterances. Si
 id: {
 chip: "Manual Packers · v1.0.0.0",
 download: "Unduh",
+downloadLatest: "Unduh v1.0.0.0",
+selectVersion: "Pilih versi lain",
 github: "Repositori GitHub",
 developer: "Pengembang",
 version: "Versi Terbaru",

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- SLOT 1: Page Metadata & Critical CSS -->
+  <title>{{PAGE_TITLE}} — Radova Packers</title>
+  <meta name="description" content="{{META_DESCRIPTION}}">
+  <link rel="canonical" href="{{CANONICAL_URL}}">
+  <link rel="icon" type="image/png" href="/assets/logo.png">
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem("radova-theme") === "dark") {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (_) {}
+    })();
+  </script>
+  <!-- Copy the shared critical <style> block from index.html or categories/index.html -->
+  <link rel="stylesheet" href="/assets/css/packers-below.css" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/assets/css/fonts.css" media="print" onload="this.media='all'">
+  <noscript>
+    <link rel="stylesheet" href="/assets/css/packers-below.css">
+    <link rel="stylesheet" href="/assets/css/fonts.css">
+  </noscript>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- SLOT 2: Global Navbar (aligned with radova.org, includes .dropdown::after hover bridge) -->
+  <header class="site-header">
+    <a href="/" class="brand" aria-label="Radova Packers Home">
+      <img src="/assets/logo.png" alt="Radova Logo" class="brand-mark" width="32" height="32" decoding="async">
+      <span class="brand-name">RADOVA</span>
+    </a>
+
+    <div id="header-menu" class="header-menu">
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="/" aria-current="page">Packages</a></li>
+          <li><a href="https://radova.org/learns/">Learning</a></li>
+          <li><a href="https://radova.org/events/">Events</a></li>
+          <li><a href="https://radova.org/latest/">Latest</a></li>
+        </ul>
+      </nav>
+
+      <div class="dropdown">
+        <button type="button" id="about-menu-btn" class="btn-navy" aria-haspopup="true" aria-expanded="false">About</button>
+        <div class="dropdown-content">
+          <a href="https://radova.org/about/">About</a>
+          <a href="https://radova.org/about/history">History</a>
+          <a href="https://radova.org/about/contact">Contact</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-actions">
+      <button id="theme-toggle" type="button" class="btn-theme" aria-label="Switch to dark mode" aria-pressed="false">
+        <svg class="icon-moon" width="16" height="16" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M216.7 152.6A91.9 91.9 0 0 1 103.4 39.3a92 92 0 1 0 113.3 113.3Z"/>
+        </svg>
+        <svg class="icon-sun" width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
+          <path d="M120,40V16a8,8,0,0,1,16,0V40a8,8,0,0,1-16,0Zm72,88a64,64,0,1,1-64-64A64.07,64.07,0,0,1,192,128Zm-16,0a48,48,0,1,0-48,48A48.05,48.05,0,0,0,176,128ZM58.34,69.66A8,8,0,0,0,69.66,58.34l-16-16A8,8,0,0,0,42.34,53.66Zm0,116.68-16,16a8,8,0,0,0,11.32,11.32l16-16a8,8,0,0,0-11.32-11.32ZM192,72a8,8,0,0,0,5.66-2.34l16-16a8,8,0,0,0-11.32-11.32l-16,16A8,8,0,0,0,192,72Zm5.66,114.34a8,8,0,0,0-11.32,11.32l16,16a8,8,0,0,0,11.32-11.32ZM48,128a8,8,0,0,0-8-8H16a8,8,0,0,0,0,16H40A8,8,0,0,0,48,128Zm80,80a8,8,0,0,0-8,8v24a8,8,0,0,0,16,0V216A8,8,0,0,0,128,208Zm112-88H216a8,8,0,0,0,0,16h24a8,8,0,0,0,0-16Z"/>
+        </svg>
+        <span class="visually-hidden">Switch to dark mode</span>
+      </button>
+      <button id="nav-toggle" type="button" class="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="header-menu">
+        <svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
+          <path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"/>
+        </svg>
+        <span class="visually-hidden">Open navigation menu</span>
+      </button>
+      <button id="lang-toggle" type="button" class="btn-lang" aria-label="Switch language to Indonesian">EN</button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- SLOT 3: Hero Section -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-spec-strip" data-sys="{{SYS_SPEC_LABEL}}">
+        <span class="hero-chip">{{HERO_CHIP_LABEL}}</span>
+      </div>
+      <h1 id="hero-title">{{HERO_TITLE_LINE1}} <span>{{HERO_TITLE_ACCENT}}</span></h1>
+      <p class="hero-lead">{{HERO_LEAD}}</p>
+      <div class="hero-actions">
+        <a href="{{PRIMARY_CTA_URL}}" class="btn btn-primary btn-arrow">{{PRIMARY_CTA_LABEL}}</a>
+        <a href="{{SECONDARY_CTA_URL}}" class="btn btn-outline">{{SECONDARY_CTA_LABEL}}</a>
+      </div>
+    </section>
+
+    <!-- SLOT 4: Category Section Blueprint (repeat .pkg-section per category; section[data-label] auto-numbers 01, 02, ...) -->
+    <section id="{{SECTION_ID}}" class="pkg-section" data-label="{{SECTION_KICKER}}" aria-labelledby="{{SECTION_HEADING_ID}}">
+      <div class="sec-head">
+        <h2 id="{{SECTION_HEADING_ID}}" class="sec-title">{{CATEGORY_TITLE}} <span>{{CATEGORY_ACCENT}}</span></h2>
+        <p class="sec-sub">{{CATEGORY_SUBTITLE}}</p>
+      </div>
+
+      <!-- Optional: Featured 2x2 Card Pattern -->
+      <div class="featured-grid">
+        <article class="featured-card">
+          <span class="card-index-pill" aria-hidden="true">01</span>
+          <div class="featured-body">
+            <img src="{{PKG_ICON_SVG}}" alt="" class="pkg-logo-lg" width="60" height="60" loading="lazy" decoding="async">
+            <div class="featured-info">
+              <h3>{{FEATURED_PKG_NAME}}</h3>
+              <p>{{FEATURED_PKG_DESC}}</p>
+              <span class="linux-badge">For Linux Only</span>
+            </div>
+          </div>
+          <div class="card-dock">
+            <div class="dock-meta">
+              <span>MAINTAINER: <strong>{{MAINTAINER}}</strong></span>
+              <span>REVIEWS: <strong>{{REVIEWS}}</strong></span>
+            </div>
+            <a href="{{PKG_URL}}" class="btn btn-primary btn-sm">Install</a>
+          </div>
+        </article>
+      </div>
+
+      <!-- Standard 3x2 Package Card Grid Pattern -->
+      <div class="pkg-grid">
+        <a href="{{PKG_URL}}" class="pkg-card">
+          <img src="{{PKG_ICON_SVG}}" alt="" class="pkg-logo" width="48" height="48" loading="lazy" decoding="async">
+          <div class="pkg-body">
+            <h3 class="pkg-name">{{PKG_NAME}}</h3>
+            <p class="pkg-desc">{{PKG_SHORT_DESC}}</p>
+            <div class="pkg-meta"><span class="pkg-ver">{{PKG_VERSION}}</span> <span class="pkg-tag">// {{PKG_TAG}}</span></div>
+          </div>
+        </a>
+      </div>
+
+      <div class="sec-cta">
+        <a href="/categories/#{{CATEGORY_SLUG}}" class="btn btn-outline btn-sm">Explore {{CATEGORY_TITLE}}</a>
+      </div>
+    </section>
+
+    <!-- SLOT 5: Bottom CTA Section -->
+    <section class="cta-section" aria-labelledby="cta-title">
+      <div class="cta-banner">
+        <div>
+          <h2 id="cta-title">{{CTA_TITLE}}</h2>
+          <p>{{CTA_DESC}}</p>
+        </div>
+        <a href="{{CTA_URL}}" class="btn btn-primary btn-arrow">{{CTA_BUTTON_LABEL}}</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- SLOT 6: Global Footer -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <h2 class="footer-heading">Radova Packers</h2>
+        <p class="footer-brand-desc">Official package documentation and manual portal for Radova Linux.</p>
+      </div>
+      <div>
+        <h2 class="footer-heading">Navigation</h2>
+        <ul class="footer-links">
+          <li><a href="/">Packages</a></li>
+          <li><a href="/categories/">Categories</a></li>
+          <li><a href="/mans/">Install</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-heading">Resources</h2>
+        <ul class="footer-links">
+          <li><a href="/docs/">Documentation</a></li>
+          <li><a href="/talks/">Forum</a></li>
+          <li><a href="/info/">Info</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-brand-row">
+        <img src="/assets/logo.png" alt="Radova Logo" width="28" height="28" loading="lazy" decoding="async">
+        <p class="footer-copy">Copyright 2026 Radova Linux. All rights reserved.</p>
+      </div>
+      <a href="#" id="back-to-top" class="footer-top"><span data-i18n="backToTop">Back to top</span></a>
+    </div>
+  </footer>
+
+  <script src="/assets/js/site.bundle.js" defer></script>
+</body>
+</html>

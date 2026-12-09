@@ -1,4 +1,12 @@
-/* Radova Packers Index — Below-the-fold Styles */
+/* ==========================================================================
+   Radova Packers — Index & Category Below-the-Fold Stylesheet (packers-below.css)
+   1. Section Alternating Surfaces & Numbered Headers (.pkg-section, .sec-head)
+   2. Featured 2x2 Package Cards (.featured-grid, .featured-card, .card-dock)
+   3. Category 3x2 Package Grid (.pkg-grid, .pkg-card)
+   4. Split Security Section (.split-panel)
+   5. Bottom CTA Banner (.cta-section, .cta-banner)
+   6. Global Site Footer (.site-footer)
+   ========================================================================== */
 main>section.pkg-section{position:relative;padding-block:clamp(2.5rem,4.5vw,3.5rem);background:var(--surface-page)}
 main>section.pkg-section:nth-of-type(even){background:var(--surface-subtle)}
 section[data-label]{counter-increment:section-counter}
