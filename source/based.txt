@@ -7,5 +7,3 @@ niri
 fastfetch
 noctalia
 noctalia-greeter
-0ad-data
-389-ds-base
