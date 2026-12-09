@@ -19,10 +19,11 @@
   </script>
   <!-- Copy page-specific critical <style> from mans/index.html or docs/index.html, then load single-ui.css last -->
   <link rel="stylesheet" href="/assets/css/mans-below.css" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="/assets/css/single-ui.css">
+  <link rel="stylesheet" href="/assets/css/single-ui.css" media="print" onload="this.media='all'">
   <link rel="stylesheet" href="/assets/css/fonts.css" media="print" onload="this.media='all'">
   <noscript>
     <link rel="stylesheet" href="/assets/css/mans-below.css">
+    <link rel="stylesheet" href="/assets/css/single-ui.css">
     <link rel="stylesheet" href="/assets/css/fonts.css">
   </noscript>
 </head>
@@ -32,7 +33,7 @@
   <!-- SLOT 2: Global Navbar (aligned with radova.org) -->
   <header class="site-header">
     <a href="/" class="brand" aria-label="Radova Packers Home">
-      <img src="/assets/logo.png" alt="Radova Logo" class="brand-mark" width="32" height="32" decoding="async">
+      <img src="/assets/logo-64.webp" alt="Radova Logo" class="brand-mark" width="32" height="32" decoding="async">
       <span class="brand-name">RADOVA</span>
     </a>
 
@@ -80,7 +81,7 @@
     <!-- SLOT 3: Package Hero Banner & Metadata Spec Bar -->
     <div class="banner-wrapper">
       <div class="banner hero-media" data-img="{{BANNER_URL}}" data-alt="{{PACKAGE_NAME}} Banner">
-        <img src="{{BANNER_URL}}" alt="{{PACKAGE_NAME}} Banner" class="banner-img" width="1200" height="613" decoding="async">
+        <img src="{{BANNER_URL}}" srcset="{{BANNER_640_URL}} 640w, {{BANNER_768_URL}} 768w, {{BANNER_URL}} 1163w" sizes="(max-width: 767px) 100vw, 1200px" alt="{{PACKAGE_NAME}} Banner" class="banner-img" width="1200" height="613" fetchpriority="high" decoding="async">
         <noscript><img src="{{BANNER_URL}}" alt="{{PACKAGE_NAME}} Banner"></noscript>
       </div>
 
@@ -114,11 +115,11 @@
     <!-- SLOT 4: Package Section Tabs (move class="item active" & aria-current="page" to current tab) -->
     <nav aria-label="Package Sections">
       <ul class="panel">
-        <li><a href="/mans/" class="item active" aria-current="page"><span>Install</span></a></li>
-        <li><a href="/blog/" class="item"><span>Tutorial</span></a></li>
-        <li><a href="/docs/" class="item"><span>Documentation</span></a></li>
-        <li><a href="/talks/" class="item"><span>Forum</span></a></li>
-        <li><a href="/info/" class="item"><span>Info</span></a></li>
+        <li><a href="/mans/" class="item active" aria-current="page" aria-label="Install"><span>Install</span></a></li>
+        <li><a href="/blog/" class="item" aria-label="Tutorial"><span>Tutorial</span></a></li>
+        <li><a href="/docs/" class="item" aria-label="Documentation"><span>Documentation</span></a></li>
+        <li><a href="/talks/" class="item" aria-label="Forum"><span>Forum</span></a></li>
+        <li><a href="/info/" class="item" aria-label="Info"><span>Info</span></a></li>
       </ul>
     </nav>
 
@@ -195,7 +196,7 @@
     </div>
     <div class="footer-bottom">
       <div class="footer-brand-row">
-        <img src="/assets/logo.png" alt="Radova Logo" width="28" height="28" loading="lazy" decoding="async">
+        <img src="/assets/logo-64.webp" alt="Radova Logo" width="28" height="28" loading="lazy" decoding="async">
         <p class="footer-copy">Copyright 2026 Radova Linux. All rights reserved.</p>
       </div>
       <a href="#" id="back-to-top" class="footer-top"><span data-i18n="backToTop">Back to top</span></a>
