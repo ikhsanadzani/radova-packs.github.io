@@ -19,6 +19,11 @@ section[data-label]::before{content:"// " attr(data-label) "  (" counter(section
 .card-index-pill{position:absolute;top:1.25rem;inset-inline-end:1.25rem;font-family:var(--font-mono);font-size:12px;font-weight:700;color:var(--red-900);background:rgba(219,0,15,0.08);padding:0.25rem 0.6rem;border-radius:6px;line-height:1.2}
 :root[data-theme="dark"] .card-index-pill{background:rgba(219,0,15,0.2);color:#FFFFFF}
 .featured-body{padding:1.5rem 1.5rem 1.25rem;display:flex;align-items:flex-start;gap:1.1rem;flex:1}
+.pkg-logo,.pkg-logo-lg{display:block;background-position:center;background-repeat:no-repeat;background-size:contain}
+.pkg-logo--core{background-image:url("/assets/icons/pkg-core.svg")}
+.pkg-logo--dev{background-image:url("/assets/icons/pkg-dev.svg")}
+.pkg-logo--sec{background-image:url("/assets/icons/pkg-sec.svg")}
+.pkg-logo--desktop{background-image:url("/assets/icons/pkg-desktop.svg")}
 .pkg-logo-lg{width:56px;height:56px;border-radius:8px;flex-shrink:0}
 .featured-info{min-width:0;flex:1;padding-inline-end:2.25rem}
 .featured-info h3{font-size:1.3rem;font-weight:900;color:var(--text-heading);margin-bottom:0.35rem}
