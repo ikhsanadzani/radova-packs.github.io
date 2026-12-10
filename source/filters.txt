@@ -1,0 +1,12 @@
+0ad
+acl
+fastfetch
+gtk3
+gtk4
+kitty
+mpv
+networkmanager
+niri
+noctalia
+noctalia-greeter
+plymouth
