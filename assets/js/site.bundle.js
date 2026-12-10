@@ -34,6 +34,8 @@ const i18n = {
 en: {
 chip: "Packers Manual · v1.0.0.0",
 download: "Download",
+downloadLatest: "Download v1.0.0.0",
+selectVersion: "Select another version",
 github: "GitHub Repository",
 developer: "Developer",
 version: "Latest Version",
@@ -53,6 +55,8 @@ forumIntro: "The packers discussion runs on GitHub Issues through utterances. Si
 id: {
 chip: "Manual Packers · v1.0.0.0",
 download: "Unduh",
+downloadLatest: "Unduh v1.0.0.0",
+selectVersion: "Pilih versi lain",
 github: "Repositori GitHub",
 developer: "Pengembang",
 version: "Versi Terbaru",
@@ -104,6 +108,25 @@ navToggle.addEventListener("click", function () {
 const expanded = navToggle.getAttribute("aria-expanded") === "true";
 navToggle.setAttribute("aria-expanded", String(!expanded));
 headerMenu.classList.toggle("is-open", !expanded);
+});
+}
+const aboutBtn = document.getElementById("about-menu-btn");
+if (aboutBtn) {
+const aboutDrop = aboutBtn.closest(".dropdown");
+const aboutContent = aboutDrop ? aboutDrop.querySelector(".dropdown-content") : null;
+aboutBtn.addEventListener("click", function (e) {
+e.stopPropagation();
+const open = aboutBtn.getAttribute("aria-expanded") === "true";
+aboutBtn.setAttribute("aria-expanded", String(!open));
+aboutBtn.classList.toggle("active", !open);
+if (aboutContent) aboutContent.classList.toggle("active", !open);
+});
+document.addEventListener("click", function (e) {
+if (aboutDrop && !aboutDrop.contains(e.target)) {
+aboutBtn.setAttribute("aria-expanded", "false");
+aboutBtn.classList.remove("active");
+if (aboutContent) aboutContent.classList.remove("active");
+}
 });
 }
 if (backToTopBtn) {

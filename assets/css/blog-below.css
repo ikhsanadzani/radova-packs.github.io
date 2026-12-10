@@ -173,17 +173,12 @@ main {
 }
 
 .brand-mark {
-  display: inline-flex;
-  width: 28px;
-  height: 28px;
-  align-items: center;
-  justify-content: center;
+  width: 32px;
+  height: 32px;
   border-radius: 7px;
-  background: var(--red-600);
-  color: #FFFFFF;
-  font-family: var(--font-heading);
-  font-size: 15px;
-  font-weight: 900;
+  background: transparent;
+  object-fit: contain;
+  flex-shrink: 0;
 }
 
 .brand-name {
