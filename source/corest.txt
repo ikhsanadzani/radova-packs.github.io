@@ -1,3 +1,5 @@
+acl
+amd-ucode
 archlinux-keyring
 attr
 audispd-plugins
