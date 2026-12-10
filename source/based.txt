@@ -1,4 +1,5 @@
 acl
+mpv
 gtk4
 gtk3
 networkmanager
