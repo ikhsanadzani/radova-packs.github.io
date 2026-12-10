@@ -1,3 +1,4 @@
+0ad
 0ad-data
 389-ds-base
 3cpio
@@ -27,6 +28,7 @@ abuild
 accerciser
 accessibility-inspector
 accountsservice
+acl
 acme
 acme-redirect
 acme-tiny

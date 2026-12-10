@@ -1,5 +1,3 @@
-0ad
-acl
 fastfetch
 gtk3
 gtk4

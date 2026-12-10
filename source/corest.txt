@@ -1,3 +1,4 @@
+acl
 amd-ucode
 archlinux-keyring
 attr
