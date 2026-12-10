@@ -7440,7 +7440,6 @@ mpg123
 mpgtx
 mplayer
 mpop
-mpv
 mpv-mpris
 mpv-shim-default-shaders
 mpvqt
