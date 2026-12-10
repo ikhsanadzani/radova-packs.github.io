@@ -1,1 +1,1 @@
-noctalia-greeter
+plymouth
