@@ -1,1 +1,1 @@
-gtk3
+noctalia-greeter
