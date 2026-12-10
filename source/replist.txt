@@ -1,1 +1,1 @@
-kitty
+gtk3
