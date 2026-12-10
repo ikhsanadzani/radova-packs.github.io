@@ -1,4 +1,5 @@
 fastfetch
+amd-ucode
 gtk3
 gtk4
 kitty
