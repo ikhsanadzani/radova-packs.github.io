@@ -149,53 +149,93 @@
       </ul>
     </nav>
 
-    <div class="overlay overlay--left-rail">
-      <article class="content docslist">
-        <div class="header">
-          <h1 class="heading">packers Documentation</h1>
-          <span class="hero-chip">v1.0.0.0</span>
+    <div class="docs-shell docs-shell--article">
+      <details class="docs-mobile-nav">
+        <summary>Wiki Navigation</summary>
+        <ul class="docs-nav-list">
+          <li><a href="/docs/" aria-current="page">Docs Home</a></li>
+          <li><a href="/docs/installation/">Installation Guide</a></li>
+          <li><a href="/docs/acknowledgement/">Acknowledgement</a></li>
+        </ul>
+      </details>
+      <aside class="docs-nav" aria-label="Wiki navigation">
+        <div class="docs-nav-group">
+          <h2>Overview</h2>
+          <ul class="docs-nav-list">
+            <li><a href="/docs/" aria-current="page">Wiki Home</a></li>
+          </ul>
         </div>
-        <div class="pages">
-          <p>Tempor est exercitation ad qui pariatur quis adipisicing aliquip nisi ea consequat ipsum occaecat. Nostrud consequat ullamco laboris fugiat esse esse adipisicing velit laborum ipsum incididunt ut enim. Dolor pariatur nulla quis fugiat dolore excepteur. Aliquip ad quis aliqua enim do consequat.</p>
+        <div class="docs-nav-group">
+          <h2>Category</h2>
+          <ul class="docs-nav-list">
+            <li><a href="/docs/home/">Home</a></li>
+            <li><a href="/docs/installation/">Installation</a></li>
+            <li><a href="/docs/acknowledgement/">Acknowledgement</a></li>
+          </ul>
+        </div>
+        <div class="docs-nav-group">
+          <h2>Community</h2>
+          <ul class="docs-nav-list">
+            <li><a href="/talks/">How to Contribute</a></li>
+          </ul>
+        </div>
+      </aside>
+      <article class="docs-article">
+        <p class="breadcrumb"><a href="/docs/">Wiki</a> / Category / Topic Title</p>
+        <h1 id="doc-title">Sample Wiki Page Title</h1>
+        <p>This is a placeholder single wiki page with dummy content. Replace this introduction with a short summary of the topic, what it covers, and when a Radova Linux user should read it.</p>
+
+        <h2 id="overview">1. Overview</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+        <div class="callout"><span class="callout-label">Note</span><p>Use this callout block for helpful context, default paths, or quick reminders relevant to this topic.</p></div>
+
+        <h2 id="configuration">2. Configuration</h2>
+        <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Example configuration snippet:</p>
+        <pre><code># Sample configuration file (~/.config/radova/example.conf)
+set_option = true
+theme_mode = "default"
+log_level = "info"</code></pre>
+        <ul>
+          <li><strong>First item:</strong> Short description of the primary setting or step.</li>
+          <li><strong>Second item:</strong> Short description of an optional flag or preference.</li>
+          <li><strong>Third item:</strong> Short description of how to apply or reload changes.</li>
+        </ul>
+
+        <h2 id="usage">3. Common Commands &amp; Usage</h2>
+        <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+        <pre><code># Check status or version
+radova-tool --status
+
+# Apply updated settings
+radova-tool --reload</code></pre>
+        <div class="callout callout--warn"><span class="callout-label">Warning</span><p>Placeholder warning block for destructive operations, backups, or compatibility caveats.</p></div>
+
+        <h2 id="troubleshooting">4. Troubleshooting</h2>
+        <p>If something does not behave as expected, document common symptoms and verified workarounds here:</p>
+        <ol>
+          <li>Verify the configuration syntax and check service logs.</li>
+          <li>Restart the session or reload the component after editing config files.</li>
+          <li>Consult <a href="/talks/">How to Contribute</a> if you want to submit a fix to this page.</li>
+        </ol>
+
+        <nav class="docs-pager" aria-label="Article pagination">
+          <a class="pager-card" href="/docs/"><span class="pager-label">&larr; Previous</span><span class="pager-title">Wiki Home</span></a>
+          <a class="pager-card pager-card--next" href="/docs/installation/"><span class="pager-label">Next &rarr;</span><span class="pager-title">Installation Guide</span></a>
+        </nav>
+        <div class="article-meta">
+          <span>Updated <time datetime="2026-12-10">2026-12-10</time> · Radova Community</span>
+          <span><a href="https://github.com/rozard-webgen/packers" target="_blank" rel="noopener noreferrer">Edit on GitHub</a> · <a href="https://github.com/rozard-webgen/packers/issues/new" target="_blank" rel="noopener noreferrer">Report issue</a></span>
         </div>
       </article>
-
-      <div class="side-rail">
-        <aside class="sidebar" aria-label="Documentation pages">
-        <section class="pagelist">
-          <h2 class="sidebar-title">
-            <svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M104,32H64A16,16,0,0,0,48,48V208a16,16,0,0,0,16,16h40a16,16,0,0,0,16-16V48A16,16,0,0,0,104,32Zm0,176H64V48h40ZM192,32H152a16,16,0,0,0-16,16V208a16,16,0,0,0,16,16h40a16,16,0,0,0,16-16V48A16,16,0,0,0,192,32Zm0,176H152V48h40Z"/></svg>
-            <span data-i18n="navigation">Navigation</span>
-          </h2>
-          <ul class="sidebar-block">
-            <li class="item open">
-              <div class="parent is-active">
-                <span class="icons" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M213.66,82.34l-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40V216a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160ZM200,216H56V40h88V88a8,8,0,0,0,8,8h48V216Z"/></svg></span>
-                <a class="heading" href="/docs/" aria-current="page">Docs 1</a>
-              </div>
-            </li>
-            <li class="item open">
-              <div class="parent">
-                <span class="icons" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M213.66,82.34l-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40V216a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160ZM200,216H56V40h88V88a8,8,0,0,0,8,8h48V216Z"/></svg></span>
-                <a class="heading" href="/docs/acknowledgement/">acknowledgement</a>
-              </div>
-            </li>
-            <li class="item open">
-              <div class="parent">
-                <span class="icons" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M213.66,82.34l-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40V216a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160ZM200,216H56V40h88V88a8,8,0,0,0,8,8h48V216Z"/></svg></span>
-                <a class="heading" href="/docs/home/">home</a>
-              </div>
-            </li>
-            <li class="item open">
-              <div class="parent">
-                <span class="icons" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M213.66,82.34l-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40V216a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160ZM200,216H56V40h88V88a8,8,0,0,0,8,8h48V216Z"/></svg></span>
-                <a class="heading" href="/docs/installation/">installation</a>
-              </div>
-            </li>
-          </ul>
-        </section>
-      </aside>
-      </div>
+      <nav class="docs-toc" aria-labelledby="toc-title">
+        <h2 id="toc-title">On this page</h2>
+        <ol>
+          <li><a href="#overview">Overview</a></li>
+          <li><a href="#configuration">Configuration</a></li>
+          <li><a href="#usage">Commands &amp; Usage</a></li>
+          <li><a href="#troubleshooting">Troubleshooting</a></li>
+        </ol>
+      </nav>
     </div>
   </main>
 

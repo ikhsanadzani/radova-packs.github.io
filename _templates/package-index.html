@@ -95,38 +95,30 @@
         <p class="sec-sub">{{CATEGORY_SUBTITLE}}</p>
       </div>
 
-      <!-- Optional: Featured 2x2 Card Pattern -->
+      <!-- Optional: Featured 2x2 Card Pattern (Wiki-style featured modifier) -->
       <div class="featured-grid">
-        <article class="featured-card">
-          <span class="card-index-pill" aria-hidden="true">01</span>
-          <div class="featured-body">
-            <img src="{{PKG_ICON_SVG}}" alt="" class="pkg-logo-lg" width="60" height="60" loading="lazy" decoding="async">
-            <div class="featured-info">
-              <h3>{{FEATURED_PKG_NAME}}</h3>
-              <p>{{FEATURED_PKG_DESC}}</p>
-              <span class="linux-badge">For Linux Only</span>
-            </div>
+        <article class="wiki-card wiki-card--featured">
+          <div class="wiki-card-head">
+            <div class="wiki-card-brand"><span class="pkg-logo pkg-logo--{{CATEGORY_SLUG}}" aria-hidden="true"></span><h3>{{FEATURED_PKG_NAME}}</h3></div>
+            <span class="wiki-card-num" aria-hidden="true">01</span>
           </div>
-          <div class="card-dock">
-            <div class="dock-meta">
-              <span>MAINTAINER: <strong>{{MAINTAINER}}</strong></span>
-              <span>REVIEWS: <strong>{{REVIEWS}}</strong></span>
-            </div>
-            <a href="{{PKG_URL}}" class="btn btn-primary btn-sm">Install</a>
-          </div>
+          <ul class="wiki-links">
+            <li><a href="{{PKG_URL}}">Install &amp; Manual</a><p class="item-desc">{{FEATURED_PKG_DESC}} · {{MAINTAINER}} · {{REVIEWS}} reviews</p></li>
+          </ul>
         </article>
       </div>
 
-      <!-- Standard 3x2 Package Card Grid Pattern -->
+      <!-- Standard Package Card Grid Pattern (Wiki-style card + CSS package logo) -->
       <div class="pkg-grid">
-        <a href="{{PKG_URL}}" class="pkg-card">
-          <img src="{{PKG_ICON_SVG}}" alt="" class="pkg-logo" width="48" height="48" loading="lazy" decoding="async">
-          <div class="pkg-body">
-            <h3 class="pkg-name">{{PKG_NAME}}</h3>
-            <p class="pkg-desc">{{PKG_SHORT_DESC}}</p>
-            <div class="pkg-meta"><span class="pkg-ver">{{PKG_VERSION}}</span> <span class="pkg-tag">// {{PKG_TAG}}</span></div>
+        <article class="wiki-card">
+          <div class="wiki-card-head">
+            <div class="wiki-card-brand"><span class="pkg-logo pkg-logo--{{CATEGORY_SLUG}}" aria-hidden="true"></span><h3>{{PKG_NAME}}</h3></div>
+            <span class="wiki-card-num">{{PKG_VERSION}}</span>
           </div>
-        </a>
+          <ul class="wiki-links">
+            <li><a href="{{PKG_URL}}">Install &amp; Manual</a><p class="item-desc">{{PKG_SHORT_DESC}} · // {{PKG_TAG}}</p></li>
+          </ul>
+        </article>
       </div>
 
       <div class="sec-cta">

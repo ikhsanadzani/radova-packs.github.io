@@ -146,8 +146,7 @@ main > section {
 .terminal-card {
   background: #0F2347;
   border: 1px solid var(--border-card);
-  border-top: 3px solid var(--red-600);
-  border-radius: 8px;
+  border-radius: 12px;
   overflow: hidden;
   color: var(--white);
 }
@@ -433,6 +432,137 @@ section[data-label]::before {
   background: var(--surface-card);
 }
 
+/* Wiki-style Package Card (aligned with radova-wiki) */
+.wiki-card {
+  position: relative;
+  cursor: pointer;
+  background: var(--surface-card);
+  border: 1px solid var(--border-card);
+  border-radius: 16px;
+  padding: 1.25rem 1.35rem;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  transition: border-color 0.18s ease, transform 0.18s ease;
+}
+
+.wiki-card:hover {
+  border-color: rgba(219, 0, 15, 0.35);
+  transform: translateY(-2px);
+}
+
+.wiki-card--featured {
+  background: var(--surface-subtle);
+}
+
+:root[data-theme="dark"] .wiki-card--featured {
+  background: var(--surface-subtle);
+}
+
+.wiki-card--featured .wiki-card-brand .pkg-logo {
+  width: 44px;
+  height: 44px;
+}
+
+.wiki-card--featured h3 {
+  font-size: 1.15rem;
+}
+
+.wiki-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.wiki-card-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.wiki-card-brand .pkg-logo {
+  width: 36px;
+  height: 36px;
+}
+
+.wiki-card h3 {
+  font-size: 1.05rem;
+  font-weight: 900;
+  margin: 0;
+  letter-spacing: -0.015em;
+  color: var(--text-heading);
+  overflow-wrap: anywhere;
+}
+
+.wiki-card-num {
+  font: 700 11.5px/1 var(--font-mono);
+  color: var(--red-600);
+  letter-spacing: 0.06em;
+  flex-shrink: 0;
+}
+
+:root[data-theme="dark"] .wiki-card-num { color: #FF6B74; }
+
+.wiki-links {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.wiki-links li {
+  border-top: 1px solid var(--border-line);
+  padding: 0.65rem 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.wiki-links a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  color: var(--text-primary);
+  font-weight: 700;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.wiki-links a::after {
+  content: "\2192";
+  font-family: var(--font-mono);
+  font-size: 13.5px;
+  color: var(--text-muted);
+  transition: transform 0.15s ease, color 0.15s ease;
+}
+
+.wiki-links a::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.wiki-links a:hover,
+.wiki-card:hover .wiki-links a { color: var(--red-600); }
+.wiki-links a:hover::after,
+.wiki-card:hover .wiki-links a::after { transform: translateX(3px); color: var(--red-600); }
+[dir="rtl"] .wiki-links a::after { content: "\2190"; }
+[dir="rtl"] .wiki-links a:hover::after,
+[dir="rtl"] .wiki-card:hover .wiki-links a::after { transform: translateX(-3px); }
+
+.wiki-links .item-desc {
+  font-size: 13.5px;
+  color: var(--text-muted);
+  line-height: 1.5;
+  margin: 0;
+}
+
 .pkg-body { min-width: 0; flex: 1; }
 
 .pkg-name {
@@ -537,7 +667,6 @@ section[data-label]::before {
 .cta-banner {
   background: #F2F6FC;
   border: 1px solid var(--border-card);
-  border-top: 3px solid var(--red-600);
   border-radius: 8px;
   padding: clamp(1.75rem, 3vw, 2.5rem);
   display: flex;
@@ -551,7 +680,6 @@ section[data-label]::before {
 :root[data-theme="dark"] .cta-banner {
   background: #151224;
   border: 1px solid var(--border-card);
-  border-top: 3px solid var(--red-600);
 }
 
 .cta-banner h2 {
@@ -563,3 +691,123 @@ section[data-label]::before {
 }
 
 .cta-banner p { font-size: 0.975rem; color: var(--text-muted); max-width: 56ch; margin: 0; }
+
+/* Downloads Configurator (Node.js-inspired, adapted to Radova Swiss system) */
+.dl-box {
+  background: var(--surface-card);
+  border: 1px solid var(--border-card);
+  border-radius: 16px;
+  overflow: hidden;
+  min-width: 0;
+}
+
+.dl-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  padding: 0.6rem 1.25rem 0;
+  background: var(--surface-subtle);
+  border-bottom: 1px solid var(--border-line);
+}
+
+.dl-tab {
+  position: relative;
+  padding: 0.75rem 1.1rem;
+  background: transparent;
+  border: 0;
+  color: var(--text-muted);
+  font: 700 14px/1 var(--font-heading);
+  transition: color 0.15s ease;
+}
+
+.dl-tab:hover { color: var(--text-primary); }
+
+.dl-tab[aria-selected="true"] {
+  color: var(--text-heading);
+}
+
+.dl-tab[aria-selected="true"]::after {
+  content: "";
+  position: absolute;
+  left: 0.75rem;
+  right: 0.75rem;
+  bottom: -1px;
+  height: 2px;
+  background: var(--red-600);
+}
+
+.dl-body {
+  padding: clamp(1.25rem, 3vw, 2rem);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  min-width: 0;
+}
+
+.dl-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem 0.75rem;
+  font: 700 1.05rem/1.4 var(--font-heading);
+  color: var(--text-primary);
+}
+
+.dl-select {
+  appearance: none;
+  -webkit-appearance: none;
+  height: 40px;
+  padding: 0 2.1rem 0 0.85rem;
+  border-radius: 8px;
+  border: 1.5px solid var(--border-card);
+  background:
+    var(--surface-subtle)
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 256 256' fill='%235B5A78'%3E%3Cpath d='M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z'/%3E%3C/svg%3E")
+    right 0.7rem center / 12px 12px no-repeat;
+  color: var(--text-heading);
+  font: 700 13.5px/1 var(--font-mono);
+  cursor: pointer;
+  transition: border-color 0.15s ease;
+}
+
+.dl-select:hover,
+.dl-select:focus-visible { border-color: var(--red-600); }
+
+.dl-copy-btn {
+  display: inline-flex;
+  align-items: center;
+  height: 28px;
+  padding: 0 0.7rem;
+  border-radius: 6px;
+  border: 1px solid rgba(196, 192, 212, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #FFFFFF;
+  font: 700 11px/1 var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  transition: background 0.15s ease;
+}
+
+.dl-copy-btn:hover { background: rgba(255, 255, 255, 0.16); }
+
+.dl-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border-line);
+}
+
+.dl-meta {
+  font: 600 12.5px/1.4 var(--font-mono);
+  color: var(--text-muted);
+}
+
+.dl-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
