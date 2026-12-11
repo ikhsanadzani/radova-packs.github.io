@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 800 450">
+  <style>
+    g:first-of-type {
+      fill: none;
+      stroke: #91a0b7;
+      stroke-width: 1.5;
+      opacity: .24;
+    }
+
+    g:nth-of-type(2) > path {
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-dasharray: 8 92;
+      animation: banner-signal 8s linear infinite;
+    }
+
+    g:nth-of-type(2) > path:nth-of-type(2) {
+      animation-duration: 10.5s;
+      animation-direction: reverse;
+    }
+
+    g:nth-of-type(2) > path:nth-of-type(3) {
+      animation-duration: 13s;
+      animation-delay: -5s;
+    }
+
+    g:nth-of-type(3) > circle {
+      stroke-dasharray: 2 7;
+      animation: banner-orbit 9s ease-in-out infinite;
+    }
+
+    svg > circle {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: banner-node 5s ease-in-out infinite;
+    }
+
+    svg > circle:nth-of-type(2) { animation-delay: -1.2s; }
+    svg > circle:nth-of-type(3) { animation-duration: 6s; animation-delay: -2.6s; }
+    svg > circle:nth-of-type(4) { animation-duration: 5.7s; animation-delay: -.8s; }
+    svg > circle:nth-of-type(5) { animation-duration: 6.4s; animation-delay: -3.1s; }
+    svg > circle:nth-of-type(6) { animation-duration: 5.4s; animation-delay: -1.9s; }
+
+    @keyframes banner-signal {
+      from { stroke-dashoffset: 100; }
+      to { stroke-dashoffset: 0; }
+    }
+
+    @keyframes banner-node {
+      0%, 100% { transform: translateY(0) scale(.92); opacity: .72; }
+      50% { transform: translateY(-8px) scale(1.15); opacity: 1; }
+    }
+
+    @keyframes banner-orbit {
+      0%, 100% { opacity: .14; }
+      50% { opacity: .3; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      g:nth-of-type(2) > path,
+      g:nth-of-type(3) > circle,
+      svg > circle {
+        animation: none;
+      }
+
+      g:nth-of-type(2) > path,
+      g:nth-of-type(3) > circle {
+        stroke-dasharray: none;
+      }
+    }
+  </style>
+
+  <g>
+    <path d="M-50 125 L88 66 L208 98 L362 40 L518 100 L665 58 L850 135" />
+    <path d="M-50 340 L100 288 L244 342 L390 277 L548 338 L690 280 L850 330" />
+    <path d="M42 228 C42 122 198 42 400 42 C602 42 758 122 758 228 C758 334 602 408 400 408 C198 408 42 334 42 228Z" />
+  </g>
+
+  <g fill="none" stroke-width="3.5" stroke-linecap="round">
+    <path pathLength="100" stroke="#DB000F" d="M-50 125 L88 66 L208 98 L362 40 L518 100 L665 58 L850 135" />
+    <path pathLength="100" stroke="#0035C6" d="M-50 340 L100 288 L244 342 L390 277 L548 338 L690 280 L850 330" />
+    <path pathLength="100" stroke="#FF263F" d="M42 228 C42 122 198 42 400 42 C602 42 758 122 758 228 C758 334 602 408 400 408 C198 408 42 334 42 228Z" />
+  </g>
+
+  <g fill="none" stroke="#FF5B67" stroke-width="1.5" opacity=".2">
+    <circle cx="92" cy="112" r="28" />
+    <circle cx="690" cy="330" r="34" />
+    <circle cx="400" cy="42" r="14" />
+    <circle cx="400" cy="408" r="18" />
+  </g>
+
+  <circle cx="92" cy="112" r="7" fill="#DB000F" />
+  <circle cx="132" cy="87" r="4" fill="#0035C6" />
+  <circle cx="690" cy="330" r="9" fill="#0035C6" />
+  <circle cx="728" cy="352" r="4" fill="#DB000F" />
+  <circle cx="400" cy="42" r="5" fill="#DB000F" />
+  <circle cx="400" cy="408" r="5" fill="#0035C6" />
+</svg>
